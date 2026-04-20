@@ -1,0 +1,24 @@
+NewProject/
+│
+├── index.php
+├── home.php
+├── gallery.php
+├── about.php
+├── 404.php
+|__ blog.php
+|__
+|__
+|__
+|__
+|__
+|__
+|__
+│
+├── partials/
+│   ├── header.php
+│   ├── footer.php
+│
+├── images/
+│   ├── img1.jpg
+│   ├── img2.jpg
+│   ├── img3.jpg 
